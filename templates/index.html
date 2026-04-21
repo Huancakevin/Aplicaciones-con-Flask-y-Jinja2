@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="event-info">
+    <h1>{{ evento.nombre }}</h1>
+    <p>🚀 <strong>Fecha:</strong> {{ evento.fecha }}</p>
+    <p>📍 <strong>Ubicación:</strong> {{ evento.lugar }}</p>
+    <p>{{ evento.descripcion }}</p>
+    <br>
+    <a href="{{ url_for('registro') }}" style="text-decoration:none;">
+        <button type="button" style="width:auto; padding: 12px 30px;">¡Quiero asistir!</button>
+    </a>
+</div>
+{% endblock %}

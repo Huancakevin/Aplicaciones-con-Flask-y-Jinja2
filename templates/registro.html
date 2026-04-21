@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Registro - TechNova{% endblock %}
+
+{% block content %}
+    <h2>Formulario de Inscripción</h2>
+    <form method="POST">
+        <div>
+            <label>Nombre Completo:</label><br>
+            <input type="text" name="nombre" required>
+        </div>
+        <br>
+        <div>
+            <label>Correo Electrónico:</label><br>
+            <input type="email" name="email" required>
+        </div>
+        <br>
+        <div>
+            <label>Interés Principal:</label><br>
+            <select name="interes">
+                <option value="ia">Inteligencia Artificial</option>
+                <option value="web">Desarrollo Web</option>
+                <option value="cyber">Ciberseguridad</option>
+            </select>
+        </div>
+        <br>
+        <button type="submit">Enviar Inscripción</button>
+    </form>
+{% endblock %}
